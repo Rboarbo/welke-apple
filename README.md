@@ -2,6 +2,8 @@
 
 Nederlandstalige koophulp voor iPhone, iPad en iPad Air. Eén HTML-bestand: geen server, geen terminal, geen installatie voor gebruikers.
 
+**Live:** https://rboarbo.github.io/welke-apple/ · prijzen worden elke ochtend automatisch ververst ([workflow](https://github.com/Rboarbo/welke-apple/actions/workflows/prijzen.yml)).
+
 ## Gebruiken
 
 - **Direct:** dubbelklik `index.html` (Safari, Chrome of Edge). Werkt offline met de meegebouwde prijsmomentopname.
@@ -37,7 +39,7 @@ Eindjaar = introductiejaar + 6 / 7 / 8 (voorzichtig / centraal / optimistisch); 
 
 ## Grenzen (eerlijk)
 
-- De dagelijkse updater is lokaal tegen de echte bronnen gedraaid (alle 54 pagina’s OK), maar de GitHub Action zelf is nog niet op GitHub uitgevoerd. Geplande GitHub-workflows kunnen enkele minuten tot uren vertraagd zijn en worden na 60 dagen zonder repository-activiteit gepauzeerd (de dagelijkse commits houden hem actief).
+- De dagelijkse updater is op 1 januari 2027 op GitHub gedraaid (54/54 bronpagina’s OK, tests geslaagd, Pages opnieuw gebouwd). Geplande GitHub-workflows kunnen enkele minuten tot uren vertraagd zijn en worden na 60 dagen zonder repository-activiteit gepauzeerd (de dagelijkse commits houden hem actief).
 - Wijzigt een winkel zijn pagina-opbouw, dan levert die bron geen prijzen meer op; dat verschijnt als fout in “Bronnen & methode”. Er wordt nooit een prijs geschat of overgenomen.
 - Het losse bestand kan zelf geen winkelpagina’s lezen (browserbeveiliging). Na de ingestelde prijsleeftijd (standaard 7 dagen) gebruikt het advies die prijzen niet meer.
 - Prijshistorie begint op 1 januari 2027; Deal Detector-historie en prijstrend worden pas na 7 dagelijkse metingen actief.
